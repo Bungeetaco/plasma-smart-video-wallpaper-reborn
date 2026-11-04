@@ -1,17 +1,15 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# Japanese translations for luisbocanegra.smart.video.wallpaper.reborn package.
+# Copyright (C) 2026 THE luisbocanegra.smart.video.wallpaper.reborn'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the luisbocanegra.smart.video.wallpaper.reborn package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: luisbocanegra.smart.video.wallpaper.reborn\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-14 00:37+0000\n"
-"PO-Revision-Date: 2026-04-02 14:09+0800\n"
-"Last-Translator: \n"
-"Language-Team: KairikiFedora\n"
+"POT-Creation-Date: 2026-09-20 00:51+0000\n"
+"PO-Revision-Date: 2026-09-20 11:51+0800\n"
+"Last-Translator: KairikiFedora <13278297951@sina.cn>\n"
+"Language-Team: KairikiFedora <13278297951@sina.cn>\n"
 "Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -19,7 +17,7 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Poedit 3.9\n"
 
-#: package/contents/ui/VideoPlayer.qml:25
+#: package/contents/ui/VideoPlayer.qml:89
 #, kde-format
 msgid "Unknown"
 msgstr "不明"
@@ -41,9 +39,13 @@ msgid ""
 "can dedicate more time to maintain and improve this and <a href=\"%1\">my "
 "other projects</a>."
 msgstr ""
-"プラグインの使用を楽しんでいただけたら、スポンサーになったり寄付を検討してい"
-"ただけるとありがたいです。そうすれば、これおよび<a href=\"%1\">他のプロジェク"
-"ト</a>の維持・改善にもっと時間を費やすことができます。"
+"プラグインの使用を楽しんでいただけたら、スポンサーになったり寄付を検討していただけるとありがたいです。そうすれば、これおよび<a "
+"href=\"%1\">他のプロジェクト</a>の維持・改善にもっと時間を費やすことができます。"
+
+#: package/contents/ui/components/Donate.qml:27
+#, kde-format
+msgid "GitHub Sponsors"
+msgstr "GitHubスポンサー"
 
 #: package/contents/ui/components/Donate.qml:77
 #, kde-format
@@ -65,425 +67,872 @@ msgstr "KDEストアで評価する"
 msgid "About"
 msgstr "について"
 
-#: package/contents/ui/config.qml:94 package/contents/ui/config.qml:135
-#: package/contents/ui/config.qml:431 package/contents/ui/config.qml:627
-#: package/contents/ui/config.qml:790
+#: package/contents/ui/components/Header.qml:46
+#, kde-format
+msgid "Changelog"
+msgstr "変更履歴"
+
+#: package/contents/ui/components/Header.qml:51
+#, kde-format
+msgid "Releases"
+msgstr "リリース"
+
+#: package/contents/ui/components/Header.qml:57
+#, kde-format
+msgctxt ""
+"Proper noun. If you wish, transliterate it for easier reading. Otherwise, "
+"ignore."
+msgid "Discord"
+msgstr "Discord"
+
+#: package/contents/ui/components/Header.qml:63
+#, kde-format
+msgctxt ""
+"Proper noun. If you wish, transliterate it for easier reading. Otherwise, "
+"ignore."
+msgid "Matrix"
+msgstr "Matrix"
+
+#: package/contents/ui/components/Header.qml:71
+#, kde-format
+msgid "Project page"
+msgstr "プロジェクトページ"
+
+#: package/contents/ui/components/Header.qml:74
+#, kde-format
+msgctxt ""
+"Proper noun. If you wish, transliterate it for easier reading. Otherwise, "
+"ignore."
+msgid "GitHub"
+msgstr "GitHub"
+
+#: package/contents/ui/components/Header.qml:78
+#, kde-format
+msgctxt ""
+"Proper noun. If you wish, transliterate it for easier reading. Otherwise, "
+"ignore."
+msgid "KDE Store"
+msgstr "KDEストア"
+
+#: package/contents/ui/components/Header.qml:84
+#, kde-format
+msgid "Issues"
+msgstr "Issue"
+
+#: package/contents/ui/components/Header.qml:87
+#, kde-format
+msgid "Current issues"
+msgstr "現在のIssue"
+
+#: package/contents/ui/components/Header.qml:91
+#, kde-format
+msgid "Report a bug"
+msgstr "バグを報告"
+
+#: package/contents/ui/components/Header.qml:95
+#, kde-format
+msgid "Request a feature"
+msgstr "機能をリクエスト"
+
+#: package/contents/ui/components/Header.qml:101
+#, kde-format
+msgid "Help"
+msgstr "ヘルプ"
+
+#: package/contents/ui/components/Header.qml:104
+#, kde-format
+msgid "Discussions"
+msgstr "ディスカッション"
+
+#: package/contents/ui/components/Header.qml:108
+#, kde-format
+msgid "Send an email"
+msgstr "メールを送信"
+
+#: package/contents/ui/components/Header.qml:116
+#, kde-format
+msgid "More projects"
+msgstr "その他のプロジェクト"
+
+#: package/contents/ui/config.qml:115 package/contents/ui/config.qml:156
+#: package/contents/ui/config.qml:651 package/contents/ui/config.qml:876
+#: package/contents/ui/config.qml:1054
 #, kde-format
 msgid "Never"
 msgstr "いいえ"
 
-#: package/contents/ui/config.qml:98 package/contents/ui/config.qml:131
+#: package/contents/ui/config.qml:119 package/contents/ui/config.qml:152
 #, kde-format
 msgid "Always"
 msgstr "いつも"
 
-#: package/contents/ui/config.qml:105 package/contents/ui/config.qml:142
-#: package/contents/ui/config.qml:615 package/contents/ui/config.qml:778
+#: package/contents/ui/config.qml:126 package/contents/ui/config.qml:163
+#: package/contents/ui/config.qml:864 package/contents/ui/config.qml:1042
 #, kde-format
 msgid "Maximized or full-screen windows"
 msgstr "最大化されたウィンドウまたは全画面ウィンドウ"
 
-#: package/contents/ui/config.qml:109 package/contents/ui/config.qml:146
-#: package/contents/ui/config.qml:619 package/contents/ui/config.qml:782
+#: package/contents/ui/config.qml:130 package/contents/ui/config.qml:167
+#: package/contents/ui/config.qml:868 package/contents/ui/config.qml:1046
 #, kde-format
 msgid "Active window"
 msgstr "アクティブウィンドウ"
 
-#: package/contents/ui/config.qml:113 package/contents/ui/config.qml:150
-#: package/contents/ui/config.qml:623 package/contents/ui/config.qml:786
+#: package/contents/ui/config.qml:134 package/contents/ui/config.qml:171
+#: package/contents/ui/config.qml:872 package/contents/ui/config.qml:1050
 #, kde-format
 msgid "At least one window is visible"
 msgstr "少なくとも1つのウィンドウが表示されています"
 
-#: package/contents/ui/config.qml:127
+#: package/contents/ui/config.qml:148
 #, kde-format
 msgid "Video is paused"
 msgstr "ビデオは一時停止されています"
 
-#: package/contents/ui/config.qml:175
+#: package/contents/ui/config.qml:196
 #, kde-format
 msgid "Default"
 msgstr "デフォルト"
 
-#: package/contents/ui/config.qml:230
+#: package/contents/ui/config.qml:302
 #, kde-format
 msgid "Version:"
 msgstr "バージョン："
 
-#: package/contents/ui/config.qml:236
+#: package/contents/ui/config.qml:308
 #, kde-format
 msgid "Warning"
 msgstr "警告"
 
-#: package/contents/ui/config.qml:239
+#: package/contents/ui/config.qml:311
 #, kde-format
 msgid "Click to show"
 msgstr "クリックして表示"
 
-#: package/contents/ui/config.qml:269 package/contents/ui/config.qml:1100
+#: package/contents/ui/config.qml:342 package/contents/ui/config.qml:1661
 #, kde-format
 msgid "Videos"
 msgstr "ビデオ"
 
-#: package/contents/ui/config.qml:274
+#: package/contents/ui/config.qml:347
 #, kde-format
 msgid "Playback"
 msgstr "再生"
 
-#: package/contents/ui/config.qml:279
+#: package/contents/ui/config.qml:352
 #, kde-format
 msgid "Desktop Effects"
 msgstr "デスクトップ効果"
 
-#: package/contents/ui/config.qml:284
+#: package/contents/ui/config.qml:357
+#, kde-format
+msgid "Advanced"
+msgstr "詳細設定"
+
+#: package/contents/ui/config.qml:362
 #, kde-format
 msgid "Donate"
 msgstr "寄付する"
 
-#: package/contents/ui/config.qml:299
+#: package/contents/ui/config.qml:375
+#, kde-format
+msgid "Enable debug:"
+msgstr "デバッグを有効にする:"
+
+#: package/contents/ui/config.qml:376
+#, kde-format
+msgid "Show information overlay and print debug messages to the system log"
+msgstr "情報オーバーレイを表示し、デバッグメッセージをシステムログに出力する"
+
+#: package/contents/ui/config.qml:384
 #, kde-format
 msgid "Videos are loaded in RAM, bigger files will use more system resources!"
-msgstr ""
-"ビデオはRAMに読み込まれます。大きなファイルはより多くのシステムリソースを使用"
-"します！"
+msgstr "ビデオはRAMに読み込まれます。大きなファイルはより多くのシステムリソースを使用します！"
 
-#: package/contents/ui/config.qml:306
+#: package/contents/ui/config.qml:391
 #, kde-format
 msgid ""
 "Crashes/Black screen? Try changing the Qt Media Backend to gstreamer.<br>To "
 "recover from crash remove the videos from the configuration using the "
-"command below in a terminal/tty then reboot:<br><strong><code>sed -i 's/"
-"^VideoUrls=.*$/VideoUrls=/g' $HOME/.config/plasma-org.kde.plasma.desktop-"
+"command below in a terminal/tty then reboot:<br><strong><code>sed -i "
+"'s/^VideoUrls=.*$/VideoUrls=/g' $HOME/.config/plasma-org.kde.plasma.desktop-"
 "appletsrc $HOME/.config/kscreenlockerrc</code></strong>"
 msgstr ""
-"クラッシュ/ブラックスクリーンですか？Qtメディアバックエンドをgstreamerに変更"
-"してみてください。<br>クラッシュから回復するには、下記のコマンドを端末/ttyで"
-"実行して設定からビデオを削除し、その後再起動してください："
-"<br><strong><code>sed -i 's/^VideoUrls=.*$/VideoUrls=/g' $HOME/.config/"
-"plasma-org.kde.plasma.desktop-appletsrc $HOME/.config/kscreenlockerrc</"
-"code></strong>"
+"クラッシュ/ブラックスクリーンですか？Qtメディアバックエンドをgstreamerに変更してみてください。<br>クラッシュから回復するには、下記のコマンドを端末/ttyで実行して設定からビデオを削除し、その後再起動してください：<br><strong><code>sed"
+" -i 's/^VideoUrls=.*$/VideoUrls=/g' $HOME/.config/plasma-"
+"org.kde.plasma.desktop-appletsrc "
+"$HOME/.config/kscreenlockerrc</code></strong>"
 
-#: package/contents/ui/config.qml:311
+#: package/contents/ui/config.qml:396
 #, kde-format
 msgid "Qt Media backend instructions"
 msgstr "Qt メディアバックエンドの指示"
 
-#: package/contents/ui/config.qml:321
+#: package/contents/ui/config.qml:406
 #, kde-format
 msgid ""
-"Make sure to enable Hardware video acceleration in your system to reduce CPU/"
-"GPU usage when videos are playing."
-msgstr ""
-"動画再生時のCPU/GPU使用率を下げるために、システムでハードウェアビデオアクセラ"
-"レーションを有効にしてください。"
+"Make sure to enable Hardware video acceleration in your system to reduce "
+"CPU/GPU usage when videos are playing."
+msgstr "動画再生時のCPU/GPU使用率を下げるために、システムでハードウェアビデオアクセラレーションを有効にしてください。"
 
-#: package/contents/ui/config.qml:326
+#: package/contents/ui/config.qml:411
 #, kde-format
 msgid "Learn how"
 msgstr "学ぶ方法"
 
-#: package/contents/ui/config.qml:335
+#: package/contents/ui/config.qml:421
+#, kde-format
+msgid "Hardware Video Decoding "
+msgstr "ハードウェアビデオデコード"
+
+#: package/contents/ui/config.qml:426
 #, kde-format
 msgid "Positioning:"
 msgstr "ポジショニング："
 
-#: package/contents/ui/config.qml:341
+#: package/contents/ui/config.qml:432
 #, kde-format
 msgid "Stretch"
 msgstr "ストレッチ"
 
-#: package/contents/ui/config.qml:345
+#: package/contents/ui/config.qml:436
 #, kde-format
 msgid "Keep Proportions"
 msgstr "比率を保つ"
 
-#: package/contents/ui/config.qml:349
+#: package/contents/ui/config.qml:440
 #, kde-format
 msgid "Scaled and Cropped"
 msgstr "拡大およびトリミング"
 
-#: package/contents/ui/config.qml:368
+#: package/contents/ui/config.qml:454
+#, kde-format
+msgid "Day-night switch:"
+msgstr "昼夜切り替え："
+
+#: package/contents/ui/config.qml:462 package/contents/ui/config.qml:1726
+#, kde-format
+msgid "Disabled"
+msgstr "無効"
+
+#: package/contents/ui/config.qml:464
+#, kde-format
+msgid "All videos will be played"
+msgstr "すべてのビデオが再生されます"
+
+#: package/contents/ui/config.qml:467
+#, kde-format
+msgid "Plasma style"
+msgstr "Plasmaスタイル"
+
+#: package/contents/ui/config.qml:469
+#, kde-format
+msgid "Current Plasma style's color scheme (light/dark)"
+msgstr "現在のPlasmaスタイルの配色（ライト/ダーク）"
+
+#: package/contents/ui/config.qml:472
+#, kde-format
+msgid "Custom times"
+msgstr "カスタム時刻"
+
+#: package/contents/ui/config.qml:474
+#, kde-format
+msgid "Set custom sunrise/sunset times"
+msgstr "カスタムの日の出/日の入り時刻を設定"
+
+#: package/contents/ui/config.qml:477
+#, kde-format
+msgid "Day-night cycle"
+msgstr "昼夜サイクル"
+
+#: package/contents/ui/config.qml:479
+#, kde-format
+msgid "Use KDE's Day-Night Cycle service"
+msgstr "KDEの昼夜サイクルサービスを使用"
+
+#: package/contents/ui/config.qml:482
+#, kde-format
+msgid "Always day"
+msgstr "常に昼"
+
+#: package/contents/ui/config.qml:484
+#, kde-format
+msgid "Only play videos set to the day phase"
+msgstr "昼フェーズに設定されたビデオのみ再生"
+
+#: package/contents/ui/config.qml:487
+#, kde-format
+msgid "Always night"
+msgstr "常に夜"
+
+#: package/contents/ui/config.qml:489
+#, kde-format
+msgid "Only play videos set to the night phase"
+msgstr "夜フェーズに設定されたビデオのみ再生"
+
+#: package/contents/ui/config.qml:523
+#, kde-format
+msgctxt "@action:button Configure day-night cycle times"
+msgid "Configure…"
+msgstr "設定…"
+
+#: package/contents/ui/config.qml:530
+#, kde-format
+msgctxt "@action:button Configure custom day-night times"
+msgid "Configure"
+msgstr "設定"
+
+#: package/contents/ui/config.qml:542
+#, kde-format
+msgid ""
+"⚠ The C++ plugin is not available, this feature will not work. Switch to the"
+" Smart Video Wallpaper Reborn package for your distribution if available, or"
+" build the plugin from source. See <a href='%1'>install instructions</a>."
+msgstr ""
+"⚠ C++プラグインが利用できないため、この機能は動作しません。ディストリビューション向けのSmart Video Wallpaper "
+"Rebornパッケージがあれば切り替えてください。なければソースからプラグインをビルドしてください。<a "
+"href='%1'>インストール手順</a>を参照してください。"
+
+#: package/contents/ui/config.qml:551
+#, kde-format
+msgid "Sunrise:"
+msgstr "日の出："
+
+#: package/contents/ui/config.qml:556
+#, kde-format
+msgid "Sunset:"
+msgstr "日の入り："
+
+#: package/contents/ui/config.qml:562
+#, kde-format
+msgid "Transition duration:"
+msgstr "切り替え時間："
+
+#: package/contents/ui/config.qml:574 package/contents/ui/config.qml:713
+#, kde-format
+msgid "%1 minute"
+msgid_plural "%1 minutes"
+msgstr[0] "%1分"
+
+#: package/contents/ui/config.qml:588
 #, kde-format
 msgid "Background:"
 msgstr "背景："
 
-#: package/contents/ui/config.qml:371
+#: package/contents/ui/config.qml:591
 #, kde-format
 msgid "Blur"
 msgstr "ぼかし"
 
-#: package/contents/ui/config.qml:389
+#: package/contents/ui/config.qml:609
 #, kde-format
 msgid "radius: %1px"
 msgstr "半径: %1px"
 
-#: package/contents/ui/config.qml:398 package/contents/ui/config.qml:737
+#: package/contents/ui/config.qml:618 package/contents/ui/config.qml:1001
 #, kde-format
 msgid ""
 "Quality of the blur is reduced if value exceeds 64. Higher values may cause "
 "the blur to stop working!"
-msgstr ""
-"値が64を超えるとぼかしの品質が低下します。より高い値はぼかしが機能しなくなる"
-"原因となる可能性があります！"
+msgstr "値が64を超えるとぼかしの品質が低下します。より高い値はぼかしが機能しなくなる原因となる可能性があります！"
 
-#: package/contents/ui/config.qml:412
+#: package/contents/ui/config.qml:632
 #, kde-format
 msgid "Solid color"
 msgstr "単色"
 
-#: package/contents/ui/config.qml:418
+#: package/contents/ui/config.qml:638
 #, kde-format
 msgid "Select Background Color"
 msgstr "背景色を選択"
 
-#: package/contents/ui/config.qml:426
+#: package/contents/ui/config.qml:646
 #, kde-format
 msgid "Change Wallpaper:"
 msgstr "壁紙を変更:"
 
-#: package/contents/ui/config.qml:435
+#: package/contents/ui/config.qml:655
 #, kde-format
 msgid "Slideshow"
 msgstr "スライドショー"
 
-#: package/contents/ui/config.qml:439
+#: package/contents/ui/config.qml:659
 #, kde-format
 msgid "On a Timer"
 msgstr "タイマーで"
 
-#: package/contents/ui/config.qml:451
+#: package/contents/ui/config.qml:671
 #, kde-format
 msgid ""
 "Automatically play the next video using the selected strategy. You can also "
 "change the wallpaper manually using <strong>Next Video</strong> from the "
 "Desktop right click menu."
 msgstr ""
-"選択した戦略を使用して次のビデオを自動的に再生します。デスクトップの右クリッ"
-"クメニューの <strong>次のビデオ</strong> を使って、壁紙を手動で変更することも"
-"できます。"
+"選択した戦略を使用して次のビデオを自動的に再生します。デスクトップの右クリックメニューの <strong>次のビデオ</strong> "
+"を使って、壁紙を手動で変更することもできます。"
 
-#: package/contents/ui/config.qml:472
+#: package/contents/ui/config.qml:692
 #, kde-format
 msgid "%1 hour"
 msgid_plural "%1 hours"
 msgstr[0] "%1時間"
 
-#: package/contents/ui/config.qml:493
-#, kde-format
-msgid "%1 minute"
-msgid_plural "%1 minutes"
-msgstr[0] "%1分"
-
-#: package/contents/ui/config.qml:514
+#: package/contents/ui/config.qml:734
 #, kde-format
 msgid "%1 second"
 msgid_plural "%1 seconds"
 msgstr[0] "%1秒"
 
-#: package/contents/ui/config.qml:524
+#: package/contents/ui/config.qml:744
 #, kde-format
 msgid "Random order:"
 msgstr "ランダム順:"
 
-#: package/contents/ui/config.qml:530
+#: package/contents/ui/config.qml:750
 #, kde-format
 msgid "Resume last video on startup:"
 msgstr "起動時に前回のビデオを再開:"
 
-#: package/contents/ui/config.qml:535 package/contents/ui/config.qml:806
+#: package/contents/ui/config.qml:755 package/contents/ui/config.qml:1070
 #, kde-format
 msgid "Speed:"
 msgstr "スピード："
 
-#: package/contents/ui/config.qml:556 package/contents/ui/config.qml:691
-#: package/contents/ui/config.qml:826
+#: package/contents/ui/config.qml:776 package/contents/ui/config.qml:940
+#: package/contents/ui/config.qml:1090
 #, kde-format
 msgid "Reset to default"
 msgstr "デフォルトに戻す"
 
-#: package/contents/ui/config.qml:562
+#: package/contents/ui/config.qml:782
 #, kde-format
 msgid "Crossfade (Beta):"
 msgstr "クロスフェード（ベータ）:"
 
-#: package/contents/ui/config.qml:568
+#: package/contents/ui/config.qml:788
 #, kde-format
 msgid "Duration:"
 msgstr "期間："
 
-#: package/contents/ui/config.qml:586
+#: package/contents/ui/config.qml:806 package/contents/ui/config.qml:841
 #, kde-format
 msgid "%1ms"
 msgstr "%1ミリ秒"
 
-#: package/contents/ui/config.qml:594
+#: package/contents/ui/config.qml:814
 #, kde-format
 msgid ""
 "Adds a smooth transition between videos. <strong>Uses additional Memory and "
 "may cause playback isues when enabled.</strong>"
 msgstr ""
-"動画の間にスムーズな切り替えを追加します。<strong>有効にすると追加のメモリを"
-"使用し、再生に問題が出ることがあります。</strong>"
+"動画の間にスムーズな切り替えを追加します。<strong>有効にすると追加のメモリを使用し、再生に問題が出ることがあります。</strong>"
 
-#: package/contents/ui/config.qml:605
+#: package/contents/ui/config.qml:825
+#, kde-format
+msgid "Load ahead time:"
+msgstr "先読み時間："
+
+#: package/contents/ui/config.qml:848
+#, kde-format
+msgid ""
+"Loads the next video before the current one finishes to prevent blank frames"
+" between videos. Increase this value if you still see them."
+msgstr ""
+"現在のビデオが終了する前に次のビデオを読み込み、ビデオ間の空白フレームを防ぎます。それでも空白フレームが表示される場合は、この値を大きくしてください。"
+
+#: package/contents/ui/config.qml:854
 #, kde-format
 msgid "Filter windows:"
 msgstr "フィルターウィンドウ："
 
-#: package/contents/ui/config.qml:606
+#: package/contents/ui/config.qml:855
 #, kde-format
 msgid "This screen only"
 msgstr "この画面だけ"
 
-#: package/contents/ui/config.qml:612
+#: package/contents/ui/config.qml:861
 #, kde-format
 msgid "Pause:"
 msgstr "一時停止："
 
-#: package/contents/ui/config.qml:642
+#: package/contents/ui/config.qml:891
 #, kde-format
 msgid "Mute:"
 msgstr "ミュート:"
 
-#: package/contents/ui/config.qml:656
+#: package/contents/ui/config.qml:905
 #, kde-format
 msgid "Audio device:"
 msgstr "オーディオデバイス："
 
-#: package/contents/ui/config.qml:675
+#: package/contents/ui/config.qml:924
 #, kde-format
 msgid "Volume:"
 msgstr "音量:"
 
-#: package/contents/ui/config.qml:698
+#: package/contents/ui/config.qml:948
+#, kde-format
+msgid "Audio fade in/out (seconds):"
+msgstr "オーディオのフェードイン/アウト（秒）："
+
+#: package/contents/ui/config.qml:956
+#, kde-format
+msgid ""
+"Gradually increase and decrease the volume at the beginning and end of "
+"videos. If crossfade is enabled, the final volume is a multiplication of the"
+" volume produced by the crossfade and the volume produced by the audio fade "
+"in/out."
+msgstr ""
+"ビデオの先頭と末尾で音量を徐々に上げ下げします。クロスフェードが有効な場合、最終的な音量はクロスフェードによる音量とオーディオのフェードイン/アウトによる音量の積になります。"
+
+#: package/contents/ui/config.qml:962
 #, kde-format
 msgid "Blur:"
 msgstr "ぼかし:"
 
-#: package/contents/ui/config.qml:712
+#: package/contents/ui/config.qml:976
 #, kde-format
 msgid "Radius:"
 msgstr "半径:"
 
-#: package/contents/ui/config.qml:728
+#: package/contents/ui/config.qml:992
 #, kde-format
 msgid "%1px"
 msgstr "%1px"
 
-#: package/contents/ui/config.qml:747
+#: package/contents/ui/config.qml:1011
 #, kde-format
 msgid "Animation duration:"
 msgstr "アニメーションの期間："
 
-#: package/contents/ui/config.qml:765
+#: package/contents/ui/config.qml:1029
 #, kde-format
 msgctxt "animation duration"
 msgid "%1ms"
 msgstr "%1ms"
 
-#: package/contents/ui/config.qml:775
+#: package/contents/ui/config.qml:1039
 #, kde-format
 msgid "Alternative speed:"
 msgstr "第2速度："
 
-#: package/contents/ui/config.qml:832
+#: package/contents/ui/config.qml:1096
 #, kde-format
 msgid "On battery below:"
 msgstr "バッテリー残量の閾値："
 
-#: package/contents/ui/config.qml:848
+#: package/contents/ui/config.qml:1112
 #, kde-format
 msgctxt "battery level e.g 10%"
 msgid "%1%"
 msgstr "%1%"
 
-#: package/contents/ui/config.qml:856
+#: package/contents/ui/config.qml:1120
 #, kde-format
 msgid "Pause video"
 msgstr "ビデオを一時停止"
 
-#: package/contents/ui/config.qml:861
+#: package/contents/ui/config.qml:1125
 #, kde-format
 msgid "Disable blur"
 msgstr "ぼかしを無効にする"
 
-#: package/contents/ui/config.qml:867
+#: package/contents/ui/config.qml:1131
 #, kde-format
 msgid "Pause on screen off:"
 msgstr "画面オフ時に一時停止:"
 
-#: package/contents/ui/config.qml:872
+#: package/contents/ui/config.qml:1136
 #, kde-format
 msgid "Screen state command:"
 msgstr "画面状態コマンド："
 
-#: package/contents/ui/config.qml:882
+#: package/contents/ui/config.qml:1146
 #, kde-format
 msgid ""
 "The command/script must return '0' (zero) or 'off' when the screen is off"
-msgstr ""
-"画面がオフのとき、コマンド/スクリプトは「0」または「off」を返さなければなりま"
-"せん"
+msgstr "画面がオフのとき、コマンド/スクリプトは「0」または「off」を返さなければなりません"
 
-#: package/contents/ui/config.qml:893
-#, kde-format
-msgid "Enable debug:"
-msgstr "デバッグを有効にする:"
-
-#: package/contents/ui/config.qml:894
-#, kde-format
-msgid "Print debug messages to the system log"
-msgstr "デバッグメッセージをシステムログに出力する"
-
-#: package/contents/ui/config.qml:903
+#: package/contents/ui/config.qml:1160
 #, kde-format
 msgid ""
-"Control how the Desktop Effects (e.g Overview or Peek at Desktop) affect the "
-"wallpaper when they become active. Comma separated names."
+"Control how the Desktop Effects (e.g Overview or Peek at Desktop) affect the"
+" wallpaper when they become active. Comma separated names."
 msgstr ""
-"デスクトップエフェクト（例: 概要表示やデスクトップのプレビュー）がアクティブ"
-"になったときに壁紙にどのように影響するかを制御します。カンマで区切った名前。"
+"デスクトップエフェクト（例: "
+"概要表示やデスクトップのプレビュー）がアクティブになったときに壁紙にどのように影響するかを制御します。カンマで区切った名前。"
 
-#: package/contents/ui/config.qml:913
+#: package/contents/ui/config.qml:1170
 #, kde-format
 msgid "Play in:"
 msgstr "有効時に再生："
 
-#: package/contents/ui/config.qml:921
+#: package/contents/ui/config.qml:1178
 #, kde-format
 msgid "Pause in:"
 msgstr "有効時に一時停止："
 
-#: package/contents/ui/config.qml:929
+#: package/contents/ui/config.qml:1186
 #, kde-format
 msgid "Show blur in:"
 msgstr "有効時にぼかしを有効にする："
 
-#: package/contents/ui/config.qml:937
+#: package/contents/ui/config.qml:1194
 #, kde-format
 msgid "Hide blur in:"
 msgstr "有効時にぼかしを無効にする："
 
-#: package/contents/ui/config.qml:945
+#: package/contents/ui/config.qml:1202
 #, kde-format
 msgid "Alternative speed in:"
 msgstr "有効時に第2速度を有効にする："
 
-#: package/contents/ui/config.qml:951
+#: package/contents/ui/config.qml:1208
 #, kde-format
 msgid ""
-"Currently enabled and <u><strong><font color='%1'>active</font></strong></u> "
-"Desktop Effects:"
-msgstr ""
-"現在有効で<u><strong><font color='%1'>アクティブ</font></strong></u>なデスク"
-"トップ効果:"
+"Currently enabled and <u><strong><font color='%1'>active</font></strong></u>"
+" Desktop Effects:"
+msgstr "現在有効で<u><strong><font color='%1'>アクティブ</font></strong></u>なデスクトップ効果:"
 
-#: package/contents/ui/config.qml:961
+#: package/contents/ui/config.qml:1218
 #, kde-format
 msgid "Select to copy"
 msgstr "コピーするために選択"
 
-#: package/contents/ui/config.qml:1080
+#: package/contents/ui/config.qml:1248
+#, kde-format
+msgid ""
+"See <a href=\"%1\">Improve performance by enabling Hardware Video "
+"Acceleration</a> for how to enable and verify if it's working."
+msgstr ""
+"有効化方法と動作確認方法については、<a "
+"href=\"%1\">ハードウェアビデオアクセラレーションを有効にしてパフォーマンスを向上</a>を参照してください。"
+
+#: package/contents/ui/config.qml:1255
+#, kde-format
+msgid ""
+"Everything in this page will also affect other programs running inside "
+"Plasma, make sure video playback still works after changing any of this."
+msgstr "このページのすべての設定はPlasma内で実行中の他のプログラムにも影響します。変更後もビデオ再生が正常に動作することを確認してください。"
+
+#: package/contents/ui/config.qml:1264
+#, kde-format
+msgid "A logout is needed to apply these changes!"
+msgstr "これらの変更を適用するにはログアウトが必要です！"
+
+#: package/contents/ui/config.qml:1272
+#, kde-format
+msgid ""
+"In case of issues, you can delete <strong>%1</strong> and logout or reboot "
+"to undo all the changes."
+msgstr "問題が発生した場合は、<strong>%1</strong>を削除してからログアウトまたは再起動すると、すべての変更を元に戻せます。"
+
+#: package/contents/ui/config.qml:1281
+#, kde-format
+msgid ""
+"These settings only apply to the Desktop and Lock screen, for them to also "
+"work on the Login Screen copy <strong>$HOME/.config/plasma-"
+"workspace/env/luisbocanegra.smart.video.wallpaper.reborn.sh</strong> to "
+"<strong>/etc/profile.d/</strong> or copy its contents to "
+"<strong>/etc/environment</strong>."
+msgstr ""
+"これらの設定はデスクトップとロック画面にのみ適用されます。ログイン画面にも適用するには、<strong>$HOME/.config/plasma-"
+"workspace/env/luisbocanegra.smart.video.wallpaper.reborn.sh</strong>を<strong>/etc/profile.d/</strong>にコピーするか、その内容を<strong>/etc/environment</strong>にコピーしてください。"
+
+#: package/contents/ui/config.qml:1289 package/contents/ui/config.qml:1924
+#, kde-format
+msgid "Open containing folder"
+msgstr "所在のフォルダーを開く"
+
+#: package/contents/ui/config.qml:1300
+#, kde-format
+msgid "Pick one based on the GPUs in your system"
+msgstr "システムのGPUに応じて選択してください"
+
+#: package/contents/ui/config.qml:1306
+#, kde-format
+msgid ""
+"Intel only or paired with another vendor GPU:<br>- FFmpeg + VA-API "
+"acceleration backend + iHD VA-API driver<br>- FFmpeg + Quick Sync "
+"acceleration backend<br>- FFmpeg + Vulkan acceleration backend if Intel is "
+"the primary renderer or the other GPU does not support it"
+msgstr ""
+"Intel単体または他社GPUと併用：<br>- FFmpeg + VA-APIアクセラレーションバックエンド + iHD VA-"
+"APIドライバー<br>- FFmpeg + Quick Syncアクセラレーションバックエンド<br>- "
+"Intelがプライマリレンダラーであるか、他のGPUが対応していない場合はFFmpeg + Vulkanアクセラレーションバックエンド"
+
+#: package/contents/ui/config.qml:1312
+#, kde-format
+msgid ""
+"AMD only or paired with another vendor GPU:<br>- FFmpeg + VA-API "
+"acceleration backend + radeonsi VA-API driver<br>- FFmpeg + Vulkan "
+"acceleration backend if AMD is the primary renderer or the other GPU does "
+"not support it"
+msgstr ""
+"AMD単体または他社GPUと併用：<br>- FFmpeg + VA-APIアクセラレーションバックエンド + radeonsi VA-"
+"APIドライバー<br>- AMDがプライマリレンダラーであるか、他のGPUが対応していない場合はFFmpeg + "
+"Vulkanアクセラレーションバックエンド"
+
+#: package/contents/ui/config.qml:1318
+#, kde-format
+msgid ""
+"NVIDIA only or paired with another vendor GPU:<br>- FFmpeg + cuda "
+"acceleration backend<br>- FFmpeg + Vulkan acceleration backend if NVIDIA is "
+"the primary renderer or the other GPU does not support it"
+msgstr ""
+"NVIDIA単体または他社GPUと併用：<br>- FFmpeg + CUDAアクセラレーションバックエンド<br>- "
+"NVIDIAがプライマリレンダラーであるか、他のGPUが対応していない場合はFFmpeg + Vulkanアクセラレーションバックエンド"
+
+#: package/contents/ui/config.qml:1340
+#, kde-format
+msgid "Media backend:"
+msgstr "メディアバックエンド："
+
+#: package/contents/ui/config.qml:1343 package/contents/ui/config.qml:1371
+#: package/contents/ui/config.qml:1388 package/contents/ui/config.qml:1449
+#: package/contents/ui/config.qml:1460 package/contents/ui/config.qml:1478
+#: package/contents/ui/config.qml:1489 package/contents/ui/config.qml:1507
+#: package/contents/ui/config.qml:1543
+#, kde-format
+msgid "System default"
+msgstr "システムのデフォルト"
+
+#: package/contents/ui/config.qml:1349
+#, kde-format
+msgid ""
+"By default Qt will use the FFmpeg backend, if it causes playback issues in "
+"your system try switching to the GStreamer backend instead.<br><br>Make sure"
+" you have both backends installed in your system, on Arch the packages are "
+"<strong>qt6-multimedia-ffmpeg</strong> and <strong>qt6-multimedia-"
+"gstreamer</strong>"
+msgstr ""
+"デフォルトではQtはFFmpegバックエンドを使用します。システムで再生の問題が発生する場合は、GStreamerバックエンドに切り替えてみてください。<br><br>両方のバックエンドがシステムにインストールされていることを確認してください。Archではパッケージは<strong>qt6-multimedia-"
+"ffmpeg</strong>と<strong>qt6-multimedia-gstreamer</strong>です。"
+
+#: package/contents/ui/config.qml:1371 package/contents/ui/config.qml:1449
+#, kde-format
+msgid "Current value:"
+msgstr "現在の値："
+
+#: package/contents/ui/config.qml:1379
+#, kde-format
+msgid "Hardware acceleration backend:"
+msgstr "ハードウェアアクセラレーションバックエンド："
+
+#: package/contents/ui/config.qml:1389
+#, kde-format
+msgid "Let the system decide"
+msgstr "システムに決定させる"
+
+#: package/contents/ui/config.qml:1393
+#, kde-format
+msgid "CUDA"
+msgstr "CUDA"
+
+#: package/contents/ui/config.qml:1394
+#, kde-format
+msgid "NVIDIA and older AMD only"
+msgstr "NVIDIAおよび旧年式AMDのみ"
+
+#: package/contents/ui/config.qml:1398
+#, kde-format
+msgid "Quick Sink Video"
+msgstr "Quick Sink Video"
+
+#: package/contents/ui/config.qml:1399
+#, kde-format
+msgid "Intel only"
+msgstr "Intelのみ"
+
+#: package/contents/ui/config.qml:1403
+#, kde-format
+msgid "Video Acceleration API (VA-API)"
+msgstr "ビデオアクセラレーションAPI（VA-API）"
+
+#: package/contents/ui/config.qml:1404
+#, kde-format
+msgid "Intel, AMD and NVIDIA with nvidia-vaapi-driver"
+msgstr "Intel、AMD、およびnvidia-vaapi-driver使用のNVIDIA"
+
+#: package/contents/ui/config.qml:1408
+#, kde-format
+msgid "VDPAU"
+msgstr "VDPAU"
+
+#: package/contents/ui/config.qml:1409
+#, kde-format
+msgid "Legacy, NVIDIA only"
+msgstr "レガシー、NVIDIAのみ"
+
+#: package/contents/ui/config.qml:1413
+#, kde-format
+msgid "Vulkan"
+msgstr "Vulkan"
+
+#: package/contents/ui/config.qml:1414
+#, kde-format
+msgid "NVIDIA, Intel and AMD, needs GPU and driver support"
+msgstr "NVIDIA、Intel、AMD。GPUとドライバーのサポートが必要"
+
+#: package/contents/ui/config.qml:1443
+#, kde-format
+msgid ""
+"You can use this to force a specific gpu, for example by setting "
+"<strong>vaapi</strong> to use an integrated Intel/AMD gpu instead of a "
+"dedicated NVIDIA gpu, which normally uses <strong>cuda</strong>.<br><br>It's"
+" important to note that this may not work with some setups, create an issue "
+"on GitHub or ping me on the Discord server if you need help."
+msgstr ""
+"特定のGPUを強制的に使用することもできます。例えば<strong>vaapi</strong>に設定すると、通常は<strong>cuda</strong>を使用するNVIDIA専用GPUの代わりに、Intel/AMD統合GPUを使用できます。<br><br>一部の構成では動作しないことがあります。サポートが必要な場合は、GitHubでIssueを作成するか、Discordサーバーでご連絡ください。"
+
+#: package/contents/ui/config.qml:1457
+#, kde-format
+msgid "VA-API driver:"
+msgstr "VA-APIドライバー："
+
+#: package/contents/ui/config.qml:1472
+#, kde-format
+msgid ""
+"Select the VA-API driver to use. See the link at the top of this section for"
+" the required system packages."
+msgstr "使用するVA-APIドライバーを選択してください。必要なシステムパッケージについては、このセクション上部のリンクを参照してください。"
+
+#: package/contents/ui/config.qml:1478 package/contents/ui/config.qml:1507
+#: package/contents/ui/config.qml:1543
+#, kde-format
+msgid "Current value: "
+msgstr "現在の値： "
+
+#: package/contents/ui/config.qml:1486
+#, kde-format
+msgid "VDPAU driver:"
+msgstr "VDPAUドライバー："
+
+#: package/contents/ui/config.qml:1501
+#, kde-format
+msgid "NVIDIA (and older AMD) not recommended or supported on modern hardware"
+msgstr "NVIDIA（および旧年式AMD）はモダンなハードウェアでは推奨されず、サポートされていません"
+
+#: package/contents/ui/config.qml:1515
+#, kde-format
+msgid "Disable hardware textures conversion:"
+msgstr "ハードウェアテクスチャ変換を無効にする："
+
+#: package/contents/ui/config.qml:1532
+#, kde-format
+msgid ""
+"GPU-based conversion for decoded and rendered video frames can significantly"
+" reduce CPU usage.<br>It is recommended to keep this disabled (unchecked) "
+"unless you encounter rendering issues like <a href='%1'>#104</a>, or log "
+"spam like the following:<br><code>eglCreateImage failed for plane 0 with "
+"error code 12300</code><br><code>vaExportSurfaceHandle failed</code>"
+msgstr ""
+"デコードおよびレンダリングされたビデオフレームのGPUベースの変換は、CPU使用率を大幅に削減できます。<br><a "
+"href='%1'>#104</a>のようなレンダリングの問題が発生するか、次のようなログの大量出力がない限り、これを無効（チェック解除）のままにすることをお勧めします：<br><code>eglCreateImage"
+" failed for plane 0 with error code "
+"12300</code><br><code>vaExportSurfaceHandle failed</code>"
+
+#: package/contents/ui/config.qml:1643
 #, kde-format
 msgid ""
 "No items found \n"
@@ -492,156 +941,194 @@ msgstr ""
 "アイテムが見つかりません\n"
 "いくつかのファイルを追加または削除してください"
 
-#: package/contents/ui/config.qml:1103
+#: package/contents/ui/config.qml:1664
 #, kde-format
 msgid "Actions…"
 msgstr "バッチ操作…"
 
-#: package/contents/ui/config.qml:1109
+#: package/contents/ui/config.qml:1670
 #, kde-format
 msgid "Disable all"
 msgstr "すべて無効にする"
 
-#: package/contents/ui/config.qml:1114
+#: package/contents/ui/config.qml:1675
 #, kde-format
 msgid "Enable all"
 msgstr "すべて有効にする"
 
-#: package/contents/ui/config.qml:1119
+#: package/contents/ui/config.qml:1680
 #, kde-format
 msgid "Swap enabled state"
 msgstr "スワップ有効状態"
 
-#: package/contents/ui/config.qml:1124
+#: package/contents/ui/config.qml:1685
 #, kde-format
 msgid "Remove all"
 msgstr "すべて削除"
 
-#: package/contents/ui/config.qml:1127
+#: package/contents/ui/config.qml:1688
 #, kde-format
 msgid "Remove all media?"
 msgstr "すべてのメディアを削除しますか？"
 
-#: package/contents/ui/config.qml:1137
+#: package/contents/ui/config.qml:1698
 #, kde-format
 msgid "Pick a file…"
 msgstr "ファイルを選択…"
 
-#: package/contents/ui/config.qml:1142
+#: package/contents/ui/config.qml:1703
 #, kde-format
 msgid "Enter path or url"
 msgstr "パスまたはURLを入力"
 
-#: package/contents/ui/config.qml:1188
+#: package/contents/ui/config.qml:1722
+#, kde-format
+msgid "Night"
+msgstr "夜"
+
+#: package/contents/ui/config.qml:1723
+#, kde-format
+msgid "Sunrise"
+msgstr "日の出"
+
+#: package/contents/ui/config.qml:1724
+#, kde-format
+msgid "Day"
+msgstr "昼"
+
+#: package/contents/ui/config.qml:1725
+#, kde-format
+msgid "Sunset"
+msgstr "日の入り"
+
+#: package/contents/ui/config.qml:1766
+#, kde-format
+msgid "Preview"
+msgstr "プレビュー"
+
+#: package/contents/ui/config.qml:1779
 #, kde-format
 msgid "Whether or not this video will be played"
 msgstr "このビデオが再生されるかどうか"
 
-#: package/contents/ui/config.qml:1208
+#: package/contents/ui/config.qml:1799
 #, kde-format
 msgid "Local file or static url"
 msgstr "ローカルファイルまたは静的URL"
 
-#: package/contents/ui/config.qml:1239
+#: package/contents/ui/config.qml:1830
 #, kde-format
 msgid ""
 "Playback speed for this video. Minimum accepted is 0.01, set to 0.0 to "
 "ignore this setting."
-msgstr ""
-"このビデオの再生速度。最小許容値は0.01で、この設定を無視するには0.0に設定して"
-"ください。"
+msgstr "このビデオの再生速度。最小許容値は0.01で、この設定を無視するには0.0に設定してください。"
 
-#: package/contents/ui/config.qml:1256
+#: package/contents/ui/config.qml:1847
 #, kde-format
 msgid ""
 "Alternative playback speed for this video. Minimum accepted is 0.01, set to "
 "0.0 to ignore this setting."
-msgstr ""
-"このビデオの代替再生速度。最低値は0.01で、この設定を無視するには0.0に設定して"
-"ください。"
+msgstr "このビデオの代替再生速度。最低値は0.01で、この設定を無視するには0.0に設定してください。"
 
-#: package/contents/ui/config.qml:1273
+#: package/contents/ui/config.qml:1873
+#, kde-format
+msgid ""
+"Phase of the day at which this video will play. If set to "
+"<strong>Disabled</strong> the video will play regardless of the current "
+"phase. <br>Current: <strong>%1</strong>"
+msgstr ""
+"このビデオが再生される時間帯。<strong>無効</strong>に設定すると、現在の時間帯に関係なく再生されます。<br>現在：<strong>%1</strong>"
+
+#: package/contents/ui/config.qml:1888
 #, kde-format
 msgid ""
 "If enabled the video will repeat instead of playing the next one.<br>Use "
 "<strong>Next Video</strong> from the Desktop right click menu to play the "
 "next video in the list."
 msgstr ""
-"有効にすると、次の動画を再生する代わりに動画が繰り返されます。<br>リスト内の"
-"次の動画を再生するには、デスクトップの右クリックメニューから<strong>次の動画"
-"</strong>を使用してください。"
+"有効にすると、次の動画を再生する代わりに動画が繰り返されます。<br>リスト内の次の動画を再生するには、デスクトップの右クリックメニューから<strong>次の動画</strong>を使用してください。"
 
-#: package/contents/ui/config.qml:1302
+#: package/contents/ui/config.qml:1902
 #, kde-format
-msgid "Preview…"
-msgstr "プレビュー…"
+msgid "Pick a file"
+msgstr "ファイルを選択"
 
-#: package/contents/ui/config.qml:1309
+#: package/contents/ui/config.qml:1912
 #, kde-format
-msgid "Open containing folder"
-msgstr "所在のフォルダーを開く"
+msgid "More actions"
+msgstr "その他の操作"
 
-#: package/contents/ui/config.qml:1317
+#: package/contents/ui/config.qml:1917
+#, kde-format
+msgid "Open in default application…"
+msgstr "デフォルトのアプリケーションで開く…"
+
+#: package/contents/ui/config.qml:1932
 #, kde-format
 msgid "Play this file only (disable all others)"
 msgstr "このファイルだけ再生する（他のすべてを無効にする）"
 
-#: package/contents/ui/config.qml:1327
+#: package/contents/ui/config.qml:1942
 #, kde-format
 msgid "Remove media?"
 msgstr "メディアを削除しますか？"
 
-#: package/contents/ui/config.qml:1350
+#: package/contents/ui/config.qml:1953
+#, kde-format
+msgid "Remove from list"
+msgstr "リストから削除"
+
+#: package/contents/ui/config.qml:2014
 #, kde-format
 msgid "Pick a video file"
 msgstr "ビデオファイルを選択してください"
 
-#: package/contents/ui/config.qml:1351
+#: package/contents/ui/config.qml:2015
 #, kde-format
 msgid "All files"
 msgstr "すべてのファイル"
 
-#: package/contents/ui/config.qml:1351
+#: package/contents/ui/config.qml:2015
 #, kde-format
 msgid "Video files"
 msgstr "ビデオファイル"
 
-#: package/contents/ui/main.qml:327
+#: package/contents/ui/main.qml:384
 #, kde-format
 msgid "No video source \n"
 msgstr "ビデオソースがありません \n"
 
-#: package/contents/ui/main.qml:492
+#: package/contents/ui/main.qml:609
 #, kde-format
 msgid "Next Video"
 msgstr "次のビデオ"
 
-#: package/contents/ui/main.qml:502
+#: package/contents/ui/main.qml:619
 #, kde-format
 msgid "Pause"
 msgstr "一時停止"
 
-#: package/contents/ui/main.qml:502
+#: package/contents/ui/main.qml:619
 #, kde-format
 msgid "Play"
 msgstr "再生"
 
-#: package/contents/ui/main.qml:504
-#, fuzzy, kde-format
+#: package/contents/ui/main.qml:621
+#, kde-format
 msgid "Default Playback"
-msgstr "再生"
+msgstr "デフォルト再生"
 
-#: package/contents/ui/main.qml:525
+#: package/contents/ui/main.qml:642
 #, kde-format
 msgid "Mute"
 msgstr "ミュート"
 
-#: package/contents/ui/main.qml:525
+#: package/contents/ui/main.qml:642
 #, kde-format
 msgid "Unmute"
 msgstr "ミュート解除"
 
-#: package/contents/ui/main.qml:527
-#, fuzzy, kde-format
+#: package/contents/ui/main.qml:644
+#, kde-format
 msgid "Default Muting"
-msgstr "デフォルト"
+msgstr "デフォルトでミュート"
