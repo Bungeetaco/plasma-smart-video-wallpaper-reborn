@@ -111,7 +111,12 @@ WallpaperItem {
     property bool batteryDisablesBlur: pauseBattery && main.configuration.BatteryDisablesBlur
 
     property bool screenIsOff: screenModel.screenIsOff
-    property bool isCurrentActivity: Plasmoid.activity === windowModel.currentActivity
+    // In a greeter (lock screen or login screen) no containment is bound to an
+    // activity, so Plasmoid.activity is undefined while windowModel.currentActivity
+    // still reports a real UUID. That made this always false, pinning `playing` to
+    // false. Treat a missing activity as "not activity-scoped" rather than a mismatch.
+    // On the desktop Plasmoid.activity is a real UUID, so behaviour is unchanged.
+    property bool isCurrentActivity: lockScreenMode || !Plasmoid.activity || Plasmoid.activity === windowModel.currentActivity
     property bool screenOffPausesVideo: main.configuration.ScreenOffPausesVideo
     property bool lockScreenMode: false
     property bool debugEnabled: main.configuration.DebugEnabled

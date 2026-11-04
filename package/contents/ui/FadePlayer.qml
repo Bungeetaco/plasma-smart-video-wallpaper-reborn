@@ -46,6 +46,14 @@ Item {
     }
 
     property bool primaryPlayer: true
+    // Player 1 sits above player 2 (z 2 vs 1). Switching 1 -> 2 fades player 1
+    // out to reveal player 2, but player 2 has only just been given its source
+    // and has no decoded frame yet, so fading immediately exposed the black
+    // background for as long as the next clip took to start (hundreds of ms
+    // for 4K HEVC). Hold player 1 opaque until player 2 is actually playing.
+    // The 2 -> 1 direction fades player 1 in on top and cannot show a gap.
+    property bool fadeOutPending: false
+    property double fadeOutRequestedAt: 0
     property VideoPlayer player: primaryPlayer ? videoPlayer1 : videoPlayer2
     property VideoPlayer otherPlayer: primaryPlayer ? videoPlayer2 : videoPlayer1
     readonly property alias player1: videoPlayer1
@@ -68,8 +76,10 @@ Item {
             videoPlayer2.playerSource = root.currentSource;
             videoPlayer2.play();
             root.primaryPlayer = false;
-            videoPlayer1.opacity = 0;
+            root.fadeOutRequestedAt = Date.now();
+            root.fadeOutPending = true;
         } else {
+            root.fadeOutPending = false;
             videoPlayer1.playerSource = root.currentSource;
             videoPlayer1.play();
             root.primaryPlayer = true;
@@ -222,6 +232,13 @@ Item {
                 return MediaPlayer.Infinite;
         }
         onPositionChanged: {
+            if (root.fadeOutPending && position > 0) {
+                root.fadeOutPending = false;
+                if (root.debugEnabled) {
+                    console.log("Player 2 decoding after", Date.now() - root.fadeOutRequestedAt, "ms; fading player 1 out");
+                }
+                videoPlayer1.opacity = 0;
+            }
             if (root.primaryPlayer) {
                 return;
             }
