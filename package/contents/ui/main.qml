@@ -289,7 +289,7 @@ WallpaperItem {
 
     function setNextSource() {
         printLog("- Prev " + currentVideoIndex + ": " + currentSource.filename);
-        currentVideoIndex = (currentVideoIndex + 1) % videosConfig.length;
+        currentVideoIndex = (currentVideoIndex + 1) % videosCount;
         printLog("- Next " + currentVideoIndex + ": " + currentSource.filename);
     }
 
@@ -338,14 +338,15 @@ WallpaperItem {
             id: player
             anchors.fill: parent
             muted: main.muteAudio
+            disableAudioOutput: main.configuration.MuteMode === Enum.MuteMode.Always
             lastVideoPosition: main.configuration.LastVideoPosition
-            visible: main.videosConfig.length !== 0
+            visible: videosCount !== 0
             onSetNextSource: {
                 printLog("main.player.onSetNextSource");
                 main.nextVideo();
             }
             crossfadeEnabled: main.crossfadeEnabled
-            multipleVideos: main.videosConfig.length > 1
+            multipleVideos: videosCount > 1
             targetCrossfadeDuration: main.configuration.CrossfadeDuration
             debugEnabled: main.debugEnabled
             changeWallpaperMode: main.changeWallpaperMode
@@ -637,6 +638,7 @@ WallpaperItem {
             }
         },
         PlasmaCore.Action {
+            visible: main.configuration.MuteMode !== Enum.MuteMode.Always
             text: {
                 if (main.muteOverride === Enum.MuteOverride.Default) {
                     return main.muteAudio ? i18nd("plasma_wallpaper_luisbocanegra.smart.video.wallpaper.reborn", "Unmute") : i18nd("plasma_wallpaper_luisbocanegra.smart.video.wallpaper.reborn", "Mute");
